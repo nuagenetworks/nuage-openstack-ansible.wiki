@@ -25,7 +25,7 @@ Also make sure you have your Nuage VSD/VSC components up and running and integra
 
 https://github.com/openstack/openstack-ansible
 
-Now since Nuage Neutron plugin changes have NOT been back-ported to Liberty OSA code; there is a need to manually apply a patch/diff of Nuage Neutron changes before the Nuage Neutron enabled OSA deployment is done. For obtaining this Nuage Neutron plugin patch along with Nuage Networks VSP software packages, user documentation and licenses; please reach out with a query to info@nuagenetworks.net   
+Now since Nuage Neutron plugin changes have NOT been back-ported to Liberty OSA code; there is a need to manually apply a patch/diff of Nuage Neutron changes before the Nuage Neutron enabled OSA deployment is done. For obtaining this Nuage Neutron plugin patch along with Nuage Networks VSP software packages, user documentation and licenses; please reach out with a query to info@nuagenetworks.net NOTE: This manual patching of Nuage Neutron plugin changes are ONLY required to be done for Liberty OSA Nuage deployments; post Liberty releases Nuage Neutron changes will be a part of upstream OSA   
 
 - Copy the "etc/user_nuage_neutron.yml" file which could be found under the "etc" folder in VRS playbooks folder you cloned earlier and copy this file to your "/etc/openstack_deploy" on your deployment host. This file will make sure "nuage" will be used as core plugin for neutron configurations in Rackspace OSA deployment.
 
