@@ -63,6 +63,6 @@ The above step creates a symlink to Neutron whl packages
 
 - It is a pre-requisite to generate a CMS-ID and populate this value in "/etc/openstack_deploy/user_nuage_vars.yml" file   
 
-- After all concerned user variables have been updated in the mentioned user variables files under "/etc/openstack_deploy" folder; you can run the deployment to setup your OS environment. The detailed steps to run the OSA deployment have been listed in the OSA Install guide   
+- After all concerned user variable files under "/etc/openstack_deploy" have been updated as per your environment; run the deployment. The detailed steps to run the OSA deployment have been listed in the OSA Install guide   
 
 **Note: For Nuage Networks VSP software packages, user documentation and licenses please reach out with a query to info@nuagenetworks.net**
