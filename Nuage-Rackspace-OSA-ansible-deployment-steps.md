@@ -48,17 +48,17 @@ Also the "links" folder seen in the url above is a symlink to the directory host
 
    - http://your-local-web-server-ip-address/packages/neutron/liberty/nuagenetlib/nuagenetlib-3.2.7-py2-none-any.whl   
 
-->  Now change directory to your "links" folder and do: find ../packages/neutron -name "*.whl"   
+->  Now change directory to "links" folder and execute:   
 
-The output of this command will be something like this:
-../packages/neutron/liberty/nuage-openstack-neutron/nuage-openstack-neutron-3.2.7-py2-none-any.whl
-../packages/neutron/liberty/nuage-openstack-neutronclient/nuage-openstack-neutronclient-3.2.7-py2-none-any.whl
-../packages/neutron/liberty/nuagenetlib/nuagenetlib-3.2.7-py2-none-any.whl
+find ../packages/neutron -name "*.whl"   
 
--> Now again from your "links" folder; do this: find ../packages/neutron -name "*.whl" -exec ln -fs {} . ';'   
-The above step creates a symlink to your neutron whl packages
+-> Now again from "links" folder; execute this:   
 
--> Remember; we need are needing to setup such a local pypi web-server because Nuage does not have it's neutron whl packages posted at "pypi.org" for OSA to pull it directly from there during deployment; hence we set up our local web-server hosting these "whl" packages.
+find ../packages/neutron -name "*.whl" -exec ln -fs {} . ';'   
+  
+The above step creates a symlink to Neutron whl packages
+
+-> Remember; we need to setup a local web server because Nuage does not host it's packages on "pypi.org" for OSA access during deployment.   
 
 - Also add the following line to your "/etc/openstack_deploy/user_variables.yml" file:  
 
