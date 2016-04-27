@@ -38,14 +38,14 @@ These lines make sure that nuage neutron packages which have been hosted at "htt
 
 Also the "links" folder seen in the url above is a symlink to the directory hosting Neutron whl packages. To create such a symlink; these are the steps:
 
--> Create a folder called "links" at the root your web-server; in above case at "http://your-local-web-server-ip-address"   
+-> Create a folder called "links" at the root your web-server; in above case at "http://local-web-server-ip-address"   
 
 -> Make sure you have your "whl" packages copied to some location on this web-server; for eg as follows:
-   - http://your-local-web-server-ip-address/packages/neutron/liberty/nuage-openstack-neutron/nuage-openstack-neutron-3.2.7-py2-   none-any.whl   
+   - http://local-web-server-ip-address/packages/neutron/liberty/nuage-openstack-neutron/nuage-openstack-neutron-3.2.7-py2-   none-any.whl   
 
-   - http://your-local-web-server-ip-address/packages/neutron/liberty/nuage-openstack-neutronclient/nuage-openstack-neutronclient-3.2.7-py2-none-any.whl   
+   - http://local-web-server-ip-address/packages/neutron/liberty/nuage-openstack-neutronclient/nuage-openstack-neutronclient-3.2.7-py2-none-any.whl   
 
-   - http://your-local-web-server-ip-address/packages/neutron/liberty/nuagenetlib/nuagenetlib-3.2.7-py2-none-any.whl   
+   - http://local-web-server-ip-address/packages/neutron/liberty/nuagenetlib/nuagenetlib-3.2.7-py2-none-any.whl   
 
 ->  Now change directory to "links" folder and execute:   
 
