@@ -33,7 +33,7 @@ Now since Nuage Neutron plugin changes have NOT been back-ported to Liberty OSA 
 
 pip_links:
   - { name: "openstack_release", link: "{{ openstack_repo_url }}/os-releases/{{ openstack_release }}/" }
-  - { name: "nuage_repo", link: "http://<your-local-web-server-ip-address>/links/" }
+  - { name: "nuage_repo", link: "http://local-web-server-ip-address/links/" }
 
 These lines make sure that nuage neutron packages which have been hosted on "http://<your-local-web-server-ip-address>/links" local web-server will be used for nuage neutron packages installation during deployment. This is a requirement because by default for all Openstack configurations/installations; Rackspace makes use of "pip" installs which mandate the use of "whl" packages.   
 
