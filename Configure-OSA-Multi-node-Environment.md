@@ -115,7 +115,7 @@ By default, the file /etc/openstack_deploy/user_secrets.yml has no passwords. If
 
 ## Load Balancer, haproxy, and repo servers   
 
-Each node will use its Container Management bridge network during the deployment for various operations. For example, when a container on a node wants to do a pip install, it tries to contact the pypi server using the IP address that you define for internal_lb_vip_address in the /etc/openstack_deploy/openstack_user_config.yml file. If you don't have a real load balancer IP, you must use the container management IP address of the haproxy server you are using. In our case, infra1 served as the haproxy server.
+Each node will use its Container Management bridge network during the deployment for various operations. For example, when a container on a node wants to do a pip install, it tries to contact the pypi server using the IP address that you define for internal_lb_vip_address in the /etc/openstack_deploy/openstack_user_config.yml file. In absence of a real load balancer IP, use the container management IP address of the haproxy server. In this document, infra1 serves as the haproxy server.
 
 Now, for the haproxy server to work as a load balancer in this pip case, you must designate the infrastructure nodes as repo nodes. This will allow haproxy to be configured to forward pip requests to one of the infrastructure hosts as server.
 
