@@ -1,7 +1,8 @@
 # Introduction
-In April of 2016, we deployed openstack-ansible on a 5-node cluster. In doing so, we followed the instructions that can be found at [http://docs.openstack.org/developer/openstack-ansible/liberty/install-guide/index.html](http://docs.openstack.org/developer/openstack-ansible/liberty/install-guide/index.html). As you can see, we were using the Liberty distro (tag 12.0.10).
 
-The minimum deployment recommended in the document, above, is as follows:
+Please refer to the OSA Install guide for detailed instructions to setup a multi-node OpenStack environment using OSA   
+
+The minimum deployment recommended is as follows:
 * 3 infrastructure (a.k.a. controller) nodes
 * 1 logging node
 * 1 compute node
