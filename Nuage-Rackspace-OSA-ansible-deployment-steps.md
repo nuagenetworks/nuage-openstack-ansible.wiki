@@ -65,4 +65,8 @@ The above step creates a symlink to Neutron whl packages
 
 - After all concerned user variable files under "/etc/openstack_deploy" have been updated; run the deployment. The detailed steps to run the OSA deployment have been listed in the OSA Install guide   
 
+- After the OSA deployment completes successfully; run Nuage VRS playbooks from "/opt/nuage-openstack-ansible/nuage_playbooks" to setup compute targets with VRS configurations:   
+
+sudo openstack-ansible nuage_all.yml    
+
 **Note: For Nuage Networks VSP software packages, user documentation and licenses please reach out with a query to info@nuagenetworks.net**
