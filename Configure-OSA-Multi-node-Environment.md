@@ -24,7 +24,7 @@ Each VM was configured to have the following resources:
  * eth1 was on the "system" network
 
 ## Node Network Configuration
-The openstack-ansible installation document describes a general network configuration for each node. This configuration must be done manually on each node prior to playbooks being run. We will not repeat the details of that description in this wiki. It is important to note, however, that the description in the installation guide assumes that the installer will be following best-practices using bonded interfaces. For our deployment, we did not use bonded interfaces. In a manner of speaking, we used 'eth0' instead of 'bond0' and 'eth1' instead of 'bond1' as described in the guide. The result was a set of /etc/network/interfaces files that were nearly identical on each of the 5 nodes. The only difference between the files were the static IP addresses. For infra1, the static IP addresses ended with '.11'. For infra2, the static IP addresses ended with '.12'. And so on.
+The openstack-ansible installation document describes a general network configuration for each node. This configuration must be done manually on each node prior to playbooks being run. It is important to note, however, that the description in the installation guide assumes that the installer will be following best-practices using bonded interfaces. The deployment process detailed in this document assumes non-bonded interfaces.   
 
 A simplified diagram of the setup is shown, below:
 
