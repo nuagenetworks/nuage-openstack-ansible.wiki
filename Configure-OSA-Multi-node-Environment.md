@@ -3,15 +3,15 @@
 Please refer to the OSA Install guide for detailed instructions to setup a multi-node OpenStack environment   
 
 The minimum deployment recommended is as follows:
-* 3 infrastructure (a.k.a. controller) nodes
-* 1 logging node
-* 1 compute node
+* Three infrastructure (a.k.a. controller) nodes
+* One logging node
+* One compute node
 
 One of the infrastructure hosts (infra1) doubled as the deployment host. The deployment host is where the openstack-ansible code is cloned, ansible is installed, and the playbooks are run to accomplish the deployment.   
 
 # Configuration
 ## VM configuration
-We created our 5 nodes as Ubuntu 14.04 Server VMs running under KVM on a bare-metal host that also was running Ubuntu 14.04 Server. KVM was configured for the following virtual neworks:
+All five nodes used in the deployment are Ubuntu 14.04 Server VMs running under KVM on a bare-metal host that also was running Ubuntu 14.04 Server. KVM was configured for the following virtual neworks:
 * "data" network, NAT-enabled, DHCP-enabled, addresses 192.168.1.200-254 set aside for static IPs
 * "system" network, no NAT, no DHCP
 
