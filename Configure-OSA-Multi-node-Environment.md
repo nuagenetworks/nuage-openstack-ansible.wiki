@@ -111,7 +111,7 @@ Here is a sample /etc/network/interfaces file, taken from infra1:
         netmask 255.255.252.0 
 
 ## user_secrets.yml
-It is easy to miss the openstack-ansible install guide's instructions on the configuration of /etc/openstack_deploy/user_secrets.yml file. By default, the file has no passwords. If you don't update them your deployment will eventually fail due to a lack of permissions. You can avoid this by following the instructions: [http://docs.openstack.org/developer/openstack-ansible/liberty/install-guide/configure-creds.html](http://docs.openstack.org/developer/openstack-ansible/liberty/install-guide/configure-creds.html)
+By default, the file /etc/openstack_deploy/user_secrets.yml has no passwords. If this file isn't updated, OSA deployment will eventually fail due to a lack of permissions. This can be avoided by following the instructions: [http://docs.openstack.org/developer/openstack-ansible/liberty/install-guide/configure-creds.html](http://docs.openstack.org/developer/openstack-ansible/liberty/install-guide/configure-creds.html)
 
 ## Load Balancer, haproxy, and repo servers   
 
