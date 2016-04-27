@@ -155,12 +155,6 @@ To accomplish these things, we had to ensure that the following parameters were 
       internal_lb_vip_address: 172.29.236.11
       external_lb_vip_address: 172.29.236.11
 
-**Important note:**
-The openstack-ansible install guide is not terribly clear on when and if the haproxy stuff gets installed. The haxproxy-install.yml playbook must be run after host setup but before infrastructure setup. The order of playbooks should be:
-1. openstack-ansible setup-hosts.yml
-2. openstack-ansible haproxy-install.yml
-3. openstack-ansible setup-infrasctructure.yml
-
 ## Logging
 The openstack-ansible docs, in general, aren't clear on how to enable logging during an ansible playbook run. The simplest way we found was to edit /opt/openstack-ansible/playbooks/ansible.cfg and add a single line. For example:
 
