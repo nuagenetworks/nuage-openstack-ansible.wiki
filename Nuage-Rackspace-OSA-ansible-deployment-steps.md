@@ -16,7 +16,7 @@ https://github.com/nuagenetworks/nuage-openstack-ansible .
 
 - To run these playbooks; clone the above repository to the deployment host on the OpenStack multi-node cluster under "/opt/nuage-openstack-ansible"
 
-- Then copy the user variables file under "/etc/user_nuage_vars.yml" to "/etc/openstack_deploy". Make sure all parameters in this file are updated/changed as per your environment.   
+- Then copy user variables files under "/etc/user_nuage_vars.yml" and "/etc/user_nuage_neutron.yml" to "/etc/openstack_deploy". Make sure all parameters in the file "/etc/user_nuage_vars.yml" are updated/changed as per your environment.   
 
 **2) Nuage Neutron Plugin with OSA:**   
 
