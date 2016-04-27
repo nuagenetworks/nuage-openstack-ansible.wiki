@@ -63,10 +63,6 @@ The above step creates a symlink to Neutron whl packages
 
 - It is a pre-requisite to generate a CMS-ID and populate this value in "/etc/openstack_deploy/user_nuage_vars.yml" file   
 
-- After all concerned user variables have been updated in the mentioned user variables files under "/etc/openstack_deploy" folder; you can run the deployment to setup your OS environment. To deploy OSA with Nuage; you can run an end to end deployment by running the master deployment script https://github.com/nuagenetworks/nuage-openstack-ansible/blob/master/nuage_rackspace_deploy.sh from /opt/nuage-openstack-ansible folder on your deployment host as follows:   
-
-./nuage_rackspace_deploy.sh   
-
-- An alternative option to deploy OSA (with Nuage Neutron changes) would be to run individual playbooks in sequence as listed in OSA Install guide for each OpenStack release
+- After all concerned user variables have been updated in the mentioned user variables files under "/etc/openstack_deploy" folder; you can run the deployment to setup your OS environment. The detailed steps to run the OSA deployment have been listed in the OSA Install guide   
 
 **Note: For Nuage Networks VSP software packages, user documentation and licenses please reach out with a query to info@nuagenetworks.net**
