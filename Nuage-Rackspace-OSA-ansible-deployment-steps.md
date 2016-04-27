@@ -68,3 +68,5 @@ The above step creates a symlink to Neutron whl packages
 ./nuage_rackspace_deploy.sh   
 
 - An alternative option to deploy OSA (with Nuage Neutron changes) would be to run individual playbooks in sequence as listed in OSA Install guide for each OpenStack release
+
+**Note: For Nuage Networks VSP software packages, user documentation and licenses please reach out with a query to info@nuagenetworks.net**
