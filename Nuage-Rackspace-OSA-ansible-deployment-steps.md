@@ -61,7 +61,7 @@ The above step creates a symlink to Neutron whl packages
 
    nova_network_type: "nuage"   
 
-- Also make sure; you have updated the VSD-IP in the user_nuage_vars.yml file under "/etc/openstack_deploy" folder on your host. You will also need to pre-generate a CMS-ID using your VSD and populate the cms-id that got generated in your "user_nuage_vars.yml" file. 
+- It is a pre-requisite to generate a CMS-ID and populate this value in "/etc/openstack_deploy/user_nuage_vars.yml" file   
 
 - After all concerned user variables have been updated in the mentioned user variables files under "/etc/openstack_deploy" folder; you can run the deployment to setup your OS environment. To deploy OSA with Nuage; you can run an end to end deployment by running the master deployment script https://github.com/nuagenetworks/nuage-openstack-ansible/blob/master/nuage_rackspace_deploy.sh from /opt/nuage-openstack-ansible folder on your deployment host as follows:   
 
