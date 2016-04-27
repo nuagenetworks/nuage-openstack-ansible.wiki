@@ -1,6 +1,6 @@
 # Introduction
 
-Please refer to the OSA Install guide for detailed instructions to setup a multi-node OpenStack environment using OSA   
+Please refer to the OSA Install guide for detailed instructions to setup a multi-node OpenStack environment   
 
 The minimum deployment recommended is as follows:
 * 3 infrastructure (a.k.a. controller) nodes
