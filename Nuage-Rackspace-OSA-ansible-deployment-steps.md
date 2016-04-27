@@ -4,7 +4,7 @@ Prior to OSA deployment using Nuage Neutron Plugin; make sure OSA multi-node env
 
 https://github.com/nuagenetworks/nuage-openstack-ansible/wiki/Configure-OSA-Multi-node-Environment   
 
-Also make sure that Nuage VSD/VSC components up and running and integrated in your OSA multi-node cluster before you start running the ansible scripts. Refer to the Nuage VSP Install guide to get your VSD/VSC configurations and nodes up and running
+Also make sure that Nuage VSD/VSC components are functional as a part of OSA multi-node cluster prior to OSA deployment. Refer to the Nuage VSP Install guide for detailed VSD/VSC configuration steps   
 
 1) Running Nuage VRS playbooks:
 
