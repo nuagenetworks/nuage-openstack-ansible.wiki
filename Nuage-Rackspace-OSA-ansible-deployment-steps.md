@@ -77,17 +77,4 @@ Also make sure; you remove this parameter from your "/etc/openstack_deploy/user_
 
 - Also make sure; you have updated the VSD-IP in the user_nuage_vars.yml file under "/etc/openstack_deploy" folder on your host. You will also need to pre-generate a CMS-ID using your VSD and populate the cms-id that got generated in your "user_nuage_vars.yml" file. 
 
-- After all concerned user variables have been updated in the mentioned user variables files under "/etc/openstack_deploy" folder; you can run the deployment to setup your OS environment.
-
-
-**Sanity Test:**   
-
-**NOTE: You will need to log into the "utility container" on your infra target nodes to be able to source the openrc file and use neutron cli commands to create test router/networks/subnets/vports**
-
-1) To see if your neutron is setup correctly using nuage plugin; a quick test would be to log into your VSD web GUI and see if you are able to see the "default_net_partition_name" entity you specified in your user_nuage_vars.yml file before deployment.   
-
-2) The next test would be creating test domain/network/subnets and verifying they get created and are seen on your VSD web GUI. You can use the following shell script to create networks/subnets/router:    
-
-https://github.mv.usa.alcatel.com/Integration/Common-Utils/blob/master/Nuage_VSP_Util/spawn_vm.sh    
-
-NOTE: Execute the above script only till "line 47" to only create networks/subnets/router. The next lines will help you to create ports for your VMs which you should be able to create after you have run your VRS playbooks and your VRS is up and running. 
+- After all concerned user variables have been updated in the mentioned user variables files under "/etc/openstack_deploy" folder; you can run the deployment to setup your OS environment. **NOTE: To deploy OSA with Nuage; you can run an end to end deployment by running the master deployment script https://github.com/nuagenetworks/nuage-openstack-ansible/blob/master/nuage_rackspace_deploy.sh from /opt/nuage-openstack-ansible folder on your deployment host. The other option for your deployment would be to run the individual playbooks as detailed in OSA Install Guide**
