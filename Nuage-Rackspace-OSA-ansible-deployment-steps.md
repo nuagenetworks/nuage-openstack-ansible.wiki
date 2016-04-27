@@ -35,20 +35,18 @@ pip_links:
   - { name: "openstack_release", link: "{{ openstack_repo_url }}/os-releases/{{ openstack_release }}/" }
   - { name: "nuage_repo", link: "http://local-web-server-ip-address/links/" }
 
-These lines make sure that nuage neutron packages which have been hosted on "http://<your-local-web-server-ip-address>/links" local web-server will be used for nuage neutron packages installation during deployment. This is a requirement because by default for all Openstack configurations/installations; Rackspace makes use of "pip" installs which mandate the use of "whl" packages.   
+These lines make sure that nuage neutron packages which have been hosted at "http://local-web-server-ip-address/links" will be used for nuage neutron packages installation during deployment. This is a requirement because by default for all OpenStack configurations/installations; OSA makes use of "pip" installs which mandates the installation of "whl" packages.   
 
-Also, please make sure your local server is hosting neutron packages in "whl" format as OSA uses pip installs for Openstack environment setup.
+Also the "links" folder seen in the url above is a symlink to the directory hosting Neutron whl packages. To create such a symlink; these are the steps:
 
-Also the "links" folder you see in the url above is a symlink to the directory hosting your whl packages. To create such a symlink; these are the steps:
-
--> Create a folder called "links" at the root your web-server; in above case at "http://<your-local-web-server-ip-address>"   
+-> Create a folder called "links" at the root your web-server; in above case at "http://your-local-web-server-ip-address"   
 
 -> Make sure you have your "whl" packages copied to some location on this web-server; for eg as follows:
-   - http://<your-local-web-server-ip-address>/packages/neutron/liberty/nuage-openstack-neutron/nuage-openstack-neutron-3.2.7-py2-   none-any.whl   
+   - http://your-local-web-server-ip-address/packages/neutron/liberty/nuage-openstack-neutron/nuage-openstack-neutron-3.2.7-py2-   none-any.whl   
 
-   - http://<your-local-web-server-ip-address>/packages/neutron/liberty/nuage-openstack-neutronclient/nuage-openstack-neutronclient-3.2.7-py2-none-any.whl   
+   - http://your-local-web-server-ip-address/packages/neutron/liberty/nuage-openstack-neutronclient/nuage-openstack-neutronclient-3.2.7-py2-none-any.whl   
 
-   - http://<your-local-web-server-ip-address>/packages/neutron/liberty/nuagenetlib/nuagenetlib-3.2.7-py2-none-any.whl   
+   - http://your-local-web-server-ip-address/packages/neutron/liberty/nuagenetlib/nuagenetlib-3.2.7-py2-none-any.whl   
 
 ->  Now change directory to your "links" folder and do: find ../packages/neutron -name "*.whl"   
 
