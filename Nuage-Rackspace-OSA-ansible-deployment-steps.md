@@ -6,7 +6,7 @@ https://github.com/nuagenetworks/nuage-openstack-ansible/wiki/Configure-OSA-Mult
 
 Also make sure that Nuage VSD/VSC components are functional as a part of OSA multi-node cluster prior to OSA deployment. Refer to the Nuage VSP Install guide for detailed VSD/VSC configuration steps   
 
-**1) Running Nuage VRS playbooks:**
+**1) Nuage VRS Ansible Playbooks:**
 
 - These playbooks will be run after the OSA deployment completes   
 
@@ -18,7 +18,7 @@ https://github.com/nuagenetworks/nuage-openstack-ansible .
 
 - Then copy the user variables file under "/etc/user_nuage_vars.yml" to "/etc/openstack_deploy". Make sure all parameters in this file are updated/changed as per your environment.   
 
-**2) Running Nuage neutron ansible changes as a part of Rackspace OSA:**   
+**2) Nuage Neutron Plugin with OSA:**   
 
 - Clone the upstream openstack-ansible repository on to the deployment host under /opt/openstack-ansible   
 
