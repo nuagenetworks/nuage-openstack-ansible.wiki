@@ -113,8 +113,7 @@ Here is a sample /etc/network/interfaces file, taken from infra1:
 ## user_secrets.yml
 It is easy to miss the openstack-ansible install guide's instructions on the configuration of /etc/openstack_deploy/user_secrets.yml file. By default, the file has no passwords. If you don't update them your deployment will eventually fail due to a lack of permissions. You can avoid this by following the instructions: [http://docs.openstack.org/developer/openstack-ansible/liberty/install-guide/configure-creds.html](http://docs.openstack.org/developer/openstack-ansible/liberty/install-guide/configure-creds.html)
 
-## Load Balancer, haproxy, and repo servers
-The openstack-ansible installation docs say that as a best practice we must deploy a load-balancer. But the docs also make a vague statement that we can use haproxy for test and PoC environments. The docs are not very clear on the implications of this.
+## Load Balancer, haproxy, and repo servers   
 
 Each node will use its Container Management bridge network during the deployment for various operations. For example, when a container on a node wants to do a pip install, it tries to contact the pypi server using the IP address that you define for internal_lb_vip_address in the /etc/openstack_deploy/openstack_user_config.yml file. If you don't have a real load balancer IP, you must use the container management IP address of the haproxy server you are using. In our case, infra1 served as the haproxy server.
 
@@ -156,7 +155,7 @@ To accomplish these things, we had to ensure that the following parameters were 
       external_lb_vip_address: 172.29.236.11
 
 ## Logging
-The openstack-ansible docs, in general, aren't clear on how to enable logging during an ansible playbook run. The simplest way we found was to edit /opt/openstack-ansible/playbooks/ansible.cfg and add a single line. For example:
+To enable logging during an ansible playbook run, edit /opt/openstack-ansible/playbooks/ansible.cfg and add a single line. For example:   
 
     log_path = /opt/openstack-ansible/playbooks/ansible.log
 
