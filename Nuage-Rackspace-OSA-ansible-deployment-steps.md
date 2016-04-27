@@ -10,7 +10,9 @@ Also make sure that Nuage VSD/VSC components are functional as a part of OSA mul
 
 - These playbooks will run as post-patch ONLY when Rackspace is done with it's base Openstack deployment.
 
-- I have pushed these playbooks to our nuagenetworks-github page: https://github.com/nuagenetworks/nuage-openstack-ansible .
+- Nuage VRS configuration ansible playbooks would be accessible here:   
+
+https://github.com/nuagenetworks/nuage-openstack-ansible .
 
 - To run these playbooks; just clone the repository to your deployment host on Rackspace cluster under "/opt/openstack-ansible" directory where your OSA neutron code will be residing.
 
