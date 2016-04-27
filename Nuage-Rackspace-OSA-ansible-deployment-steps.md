@@ -26,8 +26,6 @@ https://github.com/openstack/openstack-ansible
 
 Now since Nuage Neutron plugin changes have NOT been back-ported to Liberty OSA code; there is a need to manually apply a patch/diff of Nuage Neutron changes before the Nuage Neutron enabled OSA deployment is done. For obtaining this Nuage Neutron plugin patch along with Nuage Networks VSP software packages, user documentation and licenses; please reach out with a query to info@nuagenetworks.net **NOTE: This manual patching of Nuage Neutron plugin changes are ONLY required to be done for Liberty OSA Nuage deployments; post Liberty releases Nuage Neutron changes will be a part of upstream OSA**   
 
-- Copy the "etc/user_nuage_neutron.yml" file which could be found under the "etc" folder in VRS playbooks folder cloned earlier and copy this file to "/etc/openstack_deploy". This file will make sure "nuage" will be used as core plugin for neutron configurations in Rackspace OSA deployment.   
-
 - Now in /etc/openstack_deploy folder in "/etc/user_variables.yml" file; add the following lines:
 
 pip_links:
@@ -57,13 +55,11 @@ find ../packages/neutron -name "*.whl" -exec ln -fs {} . ';'
   
 The above step creates a symlink to Neutron whl packages
 
--> Remember; we need to setup a local web server because Nuage does not host it's packages on "pypi.org" for OSA access during deployment.   
+-> There is a need to setup a local web server because Nuage does not host it's packages on "pypi.org" for OSA access during deployment.   
 
-- Also add the following line to your "/etc/openstack_deploy/user_variables.yml" file:  
+- Also add the following line to "/etc/openstack_deploy/user_variables.yml" file:  
 
-   nova_network_type: "nuage"
-
-Also make sure; you remove this parameter from your "/etc/openstack_deploy/user_nuage_vars.yml" file to avoid duplicate declaration of parameter variables. This line was temporarily added to the "user_nuage_vars.yml" file just for record.  
+   nova_network_type: "nuage"   
 
 - Also make sure; you have updated the VSD-IP in the user_nuage_vars.yml file under "/etc/openstack_deploy" folder on your host. You will also need to pre-generate a CMS-ID using your VSD and populate the cms-id that got generated in your "user_nuage_vars.yml" file. 
 
