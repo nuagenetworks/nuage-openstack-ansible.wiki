@@ -11,7 +11,7 @@ One of the infrastructure hosts (infra1) doubled as the deployment host. The dep
 
 # Configuration
 ## VM configuration
-All five nodes used in the deployment are Ubuntu 14.04 Server VMs running under KVM on a bare-metal host that also was running Ubuntu 14.04 Server. KVM was configured for the following virtual neworks:
+All five nodes used in the deployment are Ubuntu 14.04 Server VMs running under KVM on a bare-metal host that also was running Ubuntu 14.04 Server. OSA deployments in production would generally occur on bare metal hosts rather than VMs but this document refers to a complete VM based deployment. KVM was configured for the following virtual neworks:
 * "data" network, NAT-enabled, DHCP-enabled, addresses 192.168.1.200-254 set aside for static IPs
 * "system" network, no NAT, no DHCP
 
