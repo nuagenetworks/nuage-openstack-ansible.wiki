@@ -73,6 +73,6 @@ The above step creates a symlink to Neutron whl packages
 
     sudo openstack-ansible master.yml   
 
-This master script will setup your entire multi-node OpenStack environment   
+This master script will set up the entire multi-node OpenStack environment while also configuring compute VRS nodes   
 
 **Note: For Nuage Networks VSP software packages, user documentation and licenses please reach out with a query to info@nuagenetworks.net**
