@@ -16,10 +16,7 @@ https://github.com/nuagenetworks/nuage-openstack-ansible .
 
 - To run these playbooks; clone the above repository to the deployment host on the OpenStack multi-node cluster under "/opt/nuage-openstack-ansible"
 
-- Then copy the user variables file under "/etc/user_nuage_vars.yml" in the cloned folder to your "/etc/openstack_deploy" folder on your deployment host. Make sure you update all parameters in this file like VSC IP, nuage VRS debians repo etc as per your environment.
-
-- Then from the "nuage_playbooks" directory; run "sudo openstack-ansible nuage_all.yml". These playbooks will setup all our VRS along with nuage-metadata-agent configurations on compute targets.
-
+- Then copy the user variables file under "/etc/user_nuage_vars.yml" to "/etc/openstack_deploy". Make sure all parameters in this file are updated/changed as per your environment.   
 
 **2) Running Nuage neutron ansible changes as a part of Rackspace OSA:**   
 
