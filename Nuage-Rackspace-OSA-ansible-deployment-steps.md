@@ -20,7 +20,7 @@ https://github.com/nuagenetworks/nuage-openstack-ansible .
 
 **2) Running Nuage neutron ansible changes as a part of Rackspace OSA:**   
 
-- Clone the upstream openstack-ansible repository on to your deployment host under /opt/openstack-ansible folder. Currently for stable deployments; make sure you are using "liberty" branch of the following repository:    
+- Clone the upstream openstack-ansible repository on to the deployment host under /opt/openstack-ansible   
 
 https://github.com/openstack/openstack-ansible
 
