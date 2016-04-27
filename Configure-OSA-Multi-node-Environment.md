@@ -7,9 +7,7 @@ The minimum deployment recommended is as follows:
 * 1 logging node
 * 1 compute node
 
-One of the infrastructure hosts (infra1) doubled as the deployment host. The deployment host is where the openstack-ansible code is cloned, ansible is installed, and the playbooks are run to accomplish the deployment.
-
-In this wiki, we will not attempt to re-create all the installation steps. Instead, it is our goal to highlight areas where the documentation is incomplete or misleading. This document is generally **NOT** maintained. It is your responsibility to make sure you are following the proper documentation. This wiki is provided as a guide, not a recipe or rule book.
+One of the infrastructure hosts (infra1) doubled as the deployment host. The deployment host is where the openstack-ansible code is cloned, ansible is installed, and the playbooks are run to accomplish the deployment.   
 
 # Configuration
 ## VM configuration
