@@ -1,10 +1,10 @@
 Steps to run the Nuage OSA ansible scripts:
 
-Before you run any of the below ansible scripts; first make sure you have your OSA multi-node environment set up as per the wiki page:    
+Prior to OSA deployment using Nuage Neutron Plugin; make sure OSA multi-node environment is set up as per the wiki page:   
 
-https://github.mv.usa.alcatel.com/rparulek/NuageRackspaceLibertyAnsible/wiki/Configure-OSA-Multi-node-Environment   
+https://github.com/nuagenetworks/nuage-openstack-ansible/wiki/Configure-OSA-Multi-node-Environment   
 
-Also make sure you have your Nuage VSD/VSC components up and running and integrated in your OSA multi-node cluster before you start running the ansible scripts. Refer to the Nuage VSP Install guide to get your VSD/VSC configurations and nodes up and running
+Also make sure that Nuage VSD/VSC components up and running and integrated in your OSA multi-node cluster before you start running the ansible scripts. Refer to the Nuage VSP Install guide to get your VSD/VSC configurations and nodes up and running
 
 1) Running Nuage VRS playbooks:
 
