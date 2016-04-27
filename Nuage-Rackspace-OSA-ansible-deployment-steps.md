@@ -56,16 +56,7 @@ The output of this command will be something like this:
 ../packages/neutron/liberty/nuagenetlib/nuagenetlib-3.2.7-py2-none-any.whl
 
 -> Now again from your "links" folder; do this: find ../packages/neutron -name "*.whl" -exec ln -fs {} . ';'   
-
-This step will create a symlink for your neutron whl packages as below:
-
-root@ovs-5:/var/www/html/links# ls -al
-total 20
-drwxrwxrwx  2 root root 4096 Mar 14 06:25 .
-drwxr-xr-x 15 root root 4096 Mar 14 06:14 ..
-lrwxrwxrwx  1 root root   74 Mar 14 06:25 nuagenetlib-3.2.7-py2-none-any.whl -> ../packages/neutron/liberty/nuagenetlib/nuagenetlib-3.2.7-py2-none-any.whl
-lrwxrwxrwx  1 root root   98 Mar 14 06:25 nuage-openstack-neutron-3.2.7-py2-none-any.whl -> ../packages/neutron/liberty/nuage-openstack-neutron/nuage-openstack-neutron-3.2.7-py2-none-any.whl
-lrwxrwxrwx  1 root root  110 Mar 14 06:25 nuage-openstack-neutronclient-3.2.7-py2-none-any.whl -> ../packages/neutron/liberty/nuage-openstack-neutronclient/nuage-openstack-neutronclient-3.2.7-py2-none-any.whl
+The above step creates a symlink to your neutron whl packages
 
 -> Remember; we need are needing to setup such a local pypi web-server because Nuage does not have it's neutron whl packages posted at "pypi.org" for OSA to pull it directly from there during deployment; hence we set up our local web-server hosting these "whl" packages.
 
