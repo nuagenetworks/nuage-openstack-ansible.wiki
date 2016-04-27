@@ -14,7 +14,7 @@ Also make sure that Nuage VSD/VSC components are functional as a part of OSA mul
 
 https://github.com/nuagenetworks/nuage-openstack-ansible .
 
-- To run these playbooks; just clone the repository to your deployment host on Rackspace cluster under "/opt/openstack-ansible" directory where your OSA neutron code will be residing.
+- To run these playbooks; clone the above repository to the deployment host on the OpenStack multi-node cluster under "/opt/nuage-openstack-ansible"
 
 - Then copy the user variables file under "/etc/user_nuage_vars.yml" in the cloned folder to your "/etc/openstack_deploy" folder on your deployment host. Make sure you update all parameters in this file like VSC IP, nuage VRS debians repo etc as per your environment.
 
